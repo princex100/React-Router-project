@@ -1,16 +1,67 @@
-# React + Vite
+# 🚀 React Router Learning Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small React project built while learning **React Router (v6+)** and client-side routing concepts.
 
-Currently, two official plugins are available:
+This project focuses on understanding routing, loaders, and data fetching by building along with a tutorial and experimenting with features hands-on.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 📚 What I Practiced
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React Router setup
+- createBrowserRouter
+- Nested routes
+- Loader functions
+- Data fetching with fetch()
+- Dynamic routing
+- Component structure
+- Basic project organization
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠 Tech Stack
+
+- React
+- React Router DOM
+- JavaScript (ES6+)
+- CSS
+
+---
+
+## ▶️ Run Locally
+
+Clone the project:
+
+
+git clone https://github.com/your-username/react-router-learning.git
+Go to project folder:
+
+cd react-router-learning
+Install dependencies:
+
+npm install
+Start dev server:
+
+npm run dev
+💡 About This Project
+This project was built while following a tutorial to understand how React Router works in real applications.
+
+The goal was learning and practice — not perfection.
+
+I plan to:
+
+add custom features
+
+refactor code
+
+extend functionality
+
+build more projects independently
+
+📈 Learning Mindset
+Consistently building small projects > waiting to build one "perfect" project.
+
+This repo is part of my learning journey 🚀
+
+👤 Author
+Prince Sharma
